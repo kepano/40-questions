@@ -48,7 +48,7 @@ If you'd like to help translate the questions, you can submit your translation v
 | sr        | Serbian               | [link](/translations/sr/year.md)      | [link](/translations/sr/decade.md)      |
 | sv        | Swedish               | [link](/translations/sv/year.md)      | [link](/translations/sv/decade.md)      |
 | ta        | Tamil                 | [link](/translations/ta/year.md)      | [link](/translations/ta/decade.md)      |
-| th        | Thai                  | [link](/translations/th/year.md)      |                                         |
+| th        | Thai                  | [link](/translations/th/year.md)      | [link](/translations/th/decade.md)      |
 | tl        | Filipino              | [link](/translations/tl/year.md)      |                                         |
 | tr        | Turkish               | [link](/translations/tr/year.md)      | [link](/translations/tr/decade.md)      |
 | uk        | Ukrainian             | [link](/translations/uk/year.md)      | [link](/translations/uk/decade.md)      |
