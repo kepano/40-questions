@@ -44,7 +44,7 @@ If you'd like to help translate the questions, you can submit your translation v
 | pt        | Portuguese            | [link](/translations/pt/year.md)      | [link](/translations/pt/decade.md)      |
 | ro        | Romanian              | [link](/translations/ro/year.md)      | [link](/translations/ro/decade.md)      |
 | ru        | Russian               | [link](/translations/ru/year.md)      | [link](/translations/ru/decade.md)      |
-| sk        | Slovak                | [link](/translations/sv/year.md)      |                                         |
+| sk        | Slovak                | [link](/translations/sk/year.md)      |                                         |
 | sq        | Albanian              | [link](/translations/sq/year.md)      | [link](/translations/sq/decade.md)      |
 | sr        | Serbian               | [link](/translations/sr/year.md)      | [link](/translations/sr/decade.md)      |
 | sv        | Swedish               | [link](/translations/sv/year.md)      | [link](/translations/sv/decade.md)      |

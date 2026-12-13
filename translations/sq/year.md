@@ -1,9 +1,9 @@
 1. Çfarë bëre këtë vit që nuk e kishe bërë më parë?
 2. A i mbajte premtimet që i bëre vetes për Vitin e Ri?
-3. A lindi dikush i afërt?
+3. A lindi fëmijë dikush i afërt?
 4. A vdiq dikush i afërt?
 5. Cilat qytete/shtete vizitove?
-6. Çfarë do doje të kesh vitin tjetër që të mungoi këtë vit?
+6. Çfarë do doje të kishe vitin tjetër që të mungoi këtë vit?
 7. Cilat data të këtij viti do të të mbeten të gdhendura në kujtesë dhe pse?
 8. Cila ishte arritja jote më e madhe këtë vit?
 9. Cili ishte dështimi më i madh?
